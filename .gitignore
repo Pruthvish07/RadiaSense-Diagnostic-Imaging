@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Large Data & Model Weights (Keep sample_data.csv, ignore the rest)
+data/*.csv
+data/*.parquet
+data/*.zip
+!data/sample_data.csv
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.pkl
+
+# Secrets & Environment Variables (API Keys for DocuMind)
+.env
+.streamlit/secrets.toml
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
