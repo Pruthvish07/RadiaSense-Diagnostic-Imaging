@@ -1,0 +1,9 @@
+.git/
+.hf_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/synthetic/
+data/raw/
+.ipynb_checkpoints/

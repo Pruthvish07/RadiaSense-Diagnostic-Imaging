@@ -1,0 +1,92 @@
+{
+  "models": {
+    "cxr": {
+      "resnet50": {
+        "modality": "cxr",
+        "backbone": "resnet50",
+        "weight_path": "models/radiasense_resnet50_cxr.pt",
+        "weight_size_mb": 49.73,
+        "val_metrics": {
+          "accuracy": 0.9444,
+          "roc_auc": 0.9846,
+          "dice_score": 0.5,
+          "bleu4_score": 0.7012,
+          "avg_latency_ms": 54.34
+        },
+        "test_metrics": {
+          "accuracy": 0.8889,
+          "roc_auc": 0.9877,
+          "dice_score": 0.5,
+          "bleu4_score": 0.6703,
+          "avg_latency_ms": 55.42
+        }
+      },
+      "vit": {
+        "modality": "cxr",
+        "backbone": "vit",
+        "weight_path": "models/radiasense_vit_cxr.pt",
+        "weight_size_mb": 11.19,
+        "val_metrics": {
+          "accuracy": 0.9167,
+          "roc_auc": 0.9815,
+          "dice_score": 0.7463,
+          "bleu4_score": 0.7201,
+          "avg_latency_ms": 15.44
+        },
+        "test_metrics": {
+          "accuracy": 0.9722,
+          "roc_auc": 1.0,
+          "dice_score": 0.7407,
+          "bleu4_score": 0.761,
+          "avg_latency_ms": 15.17
+        }
+      }
+    },
+    "mri": {
+      "resnet50": {
+        "modality": "mri",
+        "backbone": "resnet50",
+        "weight_path": "models/radiasense_resnet50_mri.pt",
+        "weight_size_mb": 49.73,
+        "val_metrics": {
+          "accuracy": 1.0,
+          "roc_auc": 1.0,
+          "dice_score": 0.5587,
+          "bleu4_score": 0.8025,
+          "avg_latency_ms": 54.54
+        },
+        "test_metrics": {
+          "accuracy": 0.9167,
+          "roc_auc": 0.9959,
+          "dice_score": 0.5393,
+          "bleu4_score": 0.7425,
+          "avg_latency_ms": 55.62
+        }
+      },
+      "vit": {
+        "modality": "mri",
+        "backbone": "vit",
+        "weight_path": "models/radiasense_vit_mri.pt",
+        "weight_size_mb": 11.19,
+        "val_metrics": {
+          "accuracy": 1.0,
+          "roc_auc": 1.0,
+          "dice_score": 0.7299,
+          "bleu4_score": 0.82,
+          "avg_latency_ms": 14.99
+        },
+        "test_metrics": {
+          "accuracy": 1.0,
+          "roc_auc": 1.0,
+          "dice_score": 0.7646,
+          "bleu4_score": 0.8287,
+          "avg_latency_ms": 15.91
+        }
+      }
+    }
+  },
+  "kpi_targets": {
+    "val_accuracy_min": 0.88,
+    "roc_auc_min": 0.92
+  }
+}

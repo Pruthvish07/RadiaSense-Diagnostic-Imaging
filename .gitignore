@@ -21,3 +21,6 @@ models/*.pkl
 
 # Jupyter Notebook Checkpoints
 .ipynb_checkpoints
+data/*
+!data/sample_images/
+!data/.gitkeep
