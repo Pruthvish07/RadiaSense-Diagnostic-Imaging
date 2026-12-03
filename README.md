@@ -1,5 +1,13 @@
 # 🩻 RadiaSense — Explainable Medical Diagnostic Imaging & Radiology Triage
 
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Interactive_App-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://radiasense-imaging.streamlit.app)
+
+> **🌐 Live Cloud Deployment:** **[https://radiasense-imaging.streamlit.app](https://radiasense-imaging.streamlit.app)**
+
+
+Note: Hosted on Streamlit Community Cloud free tier—if an app has hibernated due to inactivity, click "Yes, get this app back up!" and wait ~30 seconds for the container to boot.
+
+
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110%2B-009688?style=flat-square&logo=fastapi)](api.py)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Clinical_UI-FF4B4B?style=flat-square&logo=streamlit)](app.py)
 [![PyTorch](https://img.shields.io/badge/PyTorch-ResNet50_%2B_ViT-EE4C2C?style=flat-square&logo=pytorch)](src/model.py)
